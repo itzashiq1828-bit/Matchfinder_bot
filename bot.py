@@ -20,7 +20,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def any_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await start(update, context)
 
-app_flask = Flask(name)
+app_flask = Flask(__name__)
 @app_flask.route('/')
 def home():
     return "Bot Cholche!"
@@ -28,7 +28,7 @@ def home():
 def run_flask():
     app_flask.run(host="0.0.0.0", port=10000)
 
-if name == "main":
+if __name__ == "__main__":
     threading.Thread(target=run_flask).start()
     app = Application.builder().token(TOKEN).build()
     app.add_handler(CommandHandler("start", start))

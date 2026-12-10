@@ -4,8 +4,8 @@ import threading
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = os.environ.get"9270802763:AAHHqum4jwu5_FnqfyJo4yNqYtgqmHTvf2I"
-SMARTLINK = "https://rbldlz.hottdatezone.com/?utm_source=da57dc555e50572d&ban=other&j5=1&j6=1&s1=253172&s2=2280067&s3=BossP18"
+TOKEN ="9270802763:AAHHqum4jwu5_FnqfyJo4yNqYtgqmHTvf2I"
+SMARTLINK ="https://rbldlz.hottdatezone.com/?utm_source=da57dc555e50572d&ban=other&j5=1&j6=1&s1=253172&s2=2280067&s3=BossP18"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     keyboard = [
